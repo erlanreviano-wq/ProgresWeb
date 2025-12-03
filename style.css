@@ -1,0 +1,240 @@
+/* ====== GLOBAL ====== */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  color: #123047;
+
+  /* gradien biru–pink pastel untuk seluruh halaman */
+  background: linear-gradient(180deg, #ffe0f2 0%, #e8f5ff 50%, #ffe0f2 100%);
+  background-attachment: fixed;
+}
+
+/* supaya section bg-light tidak menimpa gradien */
+.bg-light {
+  background-color: transparent !important;
+}
+
+/* konten utama turun sedikit karena navbar fixed-top */
+.page-main {
+  padding-top: 78px;
+}
+
+/* ====== NAVBAR & BRAND ====== */
+
+.navbar {
+  backdrop-filter: blur(10px);
+}
+
+.brand-mark {
+  width: 28px;
+  height: 28px;
+  border-radius: 10px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 16px;
+  background: rgba(255, 255, 255, 0.9);
+  box-shadow: 0 4px 12px rgba(15, 23, 42, 0.12);
+}
+
+.brand-title {
+  font-weight: 700;
+}
+
+/* ====== HERO SECTION ====== */
+
+.hero-section {
+  padding-top: 96px;
+  padding-bottom: 32px; /* DIPENDEKKAN agar dekat dengan "Resep Populer" */
+}
+
+.hero-title {
+  font-weight: 800;
+  color: #0b3a46;
+  line-height: 1.08;
+}
+
+.hero-title span {
+  color: #115e7b;
+}
+
+.hero-section .lead {
+  max-width: 34rem;
+}
+
+/* button utama & sekunder dengan nuansa biru–pink */
+.btn-cta-primary {
+  background: linear-gradient(90deg, #2b90ff, #1e73ff);
+  color: #fff;
+  border: none;
+  box-shadow: 0 10px 30px rgba(37, 99, 235, 0.25);
+}
+
+.btn-cta-primary:hover {
+  filter: brightness(1.03);
+  color: #fff;
+}
+
+.btn-cta-secondary {
+  background: linear-gradient(90deg, #ffd6ec, #ffe0f2);
+  color: #2b2b2b;
+  border: none;
+  box-shadow: 0 8px 24px rgba(248, 180, 217, 0.4);
+}
+
+.btn-cta-secondary:hover {
+  filter: brightness(1.03);
+  color: #2b2b2b;
+}
+
+/* gambar hero */
+.hero-card {
+  border-radius: 18px;
+  overflow: hidden;
+  box-shadow: 0 18px 45px rgba(15, 23, 42, 0.22);
+}
+
+.hero-image {
+  width: 100%;
+  height: 320px;
+  object-fit: cover;
+}
+
+/* ====== RECIPE CARDS ====== */
+
+.section-head h3 {
+  font-weight: 700;
+  color: #1f2937;
+}
+
+.recipe-card {
+  border-radius: 18px;
+  overflow: hidden;
+  box-shadow: 0 16px 40px rgba(15, 23, 42, 0.16);
+  border: none;
+  background: rgba(255, 255, 255, 0.9);
+}
+
+.recipe-card .card-img-top {
+  height: 210px;
+  object-fit: cover;
+}
+
+.truncate-3 {
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+/* ====== DETAIL RESEP (recipe_view) ====== */
+
+.recipe-view img {
+  box-shadow: 0 18px 40px rgba(15, 23, 42, 0.25);
+  border-radius: 18px;
+}
+
+.recipe-view-sidebar {
+  border-radius: 20px;
+  background: linear-gradient(180deg, #fefefe 0%, #ffe7f5 100%);
+  box-shadow: 0 18px 40px rgba(15, 23, 42, 0.20);
+}
+
+.btn-fav-gradient {
+  background: linear-gradient(90deg, #ff70a6, #ff9de1);
+  border: none;
+  color: #fff;
+  font-weight: 600;
+}
+
+.btn-fav-gradient:hover {
+  filter: brightness(1.05);
+  color: #fff;
+}
+
+.btn-outline-soft {
+  border-radius: 999px;
+  border-color: #cbd5f5;
+  color: #4b5563;
+}
+
+/* ====== ANIMASI HALUS ====== */
+
+.animate-up {
+  opacity: 0;
+  transform: translateY(14px);
+  transition: all 0.45s ease;
+}
+
+.animate-up.in-view {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* ====== FOOTER ====== */
+
+footer {
+  background: rgba(255, 255, 255, 0.88);
+  backdrop-filter: blur(10px);
+}
+
+/* ====== RESPONSIVE ====== */
+
+@media (max-width: 767.98px) {
+  .hero-section {
+    padding-top: 84px;
+    padding-bottom: 24px;
+  }
+  .hero-title {
+    font-size: 1.9rem;
+  }
+  .hero-image {
+    height: 230px;
+  }
+}
+
+/* kartu sisi detail resep */
+.recipe-view-sidebar {
+  border-radius: 20px;
+  background: linear-gradient(180deg, #fefefe 0%, #ffe7f5 100%);
+  box-shadow: 0 18px 40px rgba(15, 23, 42, 0.20);
+}
+
+/* tombol favorit gradasi pink */
+.btn-fav-gradient {
+  background: linear-gradient(90deg, #ff70a6, #ff9de1);
+  border: none;
+  color: #fff;
+  font-weight: 600;
+  border-radius: 999px;
+}
+
+.btn-fav-gradient:hover {
+  filter: brightness(1.05);
+  color: #fff;
+}
+
+/* tombol kembali lembut */
+.btn-outline-soft {
+  border-radius: 999px;
+  border-color: #cbd5f5;
+  color: #4b5563;
+  background-color: rgba(255,255,255,0.85);
+}
+
+.btn-outline-soft:hover {
+  background-color: #e5edff;
+  color: #111827;
+}
